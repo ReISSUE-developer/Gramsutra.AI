@@ -119,3 +119,4 @@ For public launch, upgrade the Render service from Free to a paid always-on plan
 
 Hosting, Gemini API use, Supabase limits/paid features, Sentinel Hub imagery and TURN relay traffic may have separate charges. Check each provider's current pricing before launch. Add optional variables only when you have created the relevant provider account. Do not send secret API keys in chat or commit them to GitHub.
 
+rks
